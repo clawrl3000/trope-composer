@@ -631,6 +631,13 @@ Create a spreadsheet or JSON seed with:
 
 Validate whether the outputs feel useful before building a full interface. Phase 0 is a learning prototype, not the full MVP data target.
 
+**Phase 0 eval gate.** Before committing to Phase 1, run a blind judgment pass:
+
+- Generate output for 25 trope-combination queries against the Phase 0 seed (mix of the 20 curated analyses and 5 uncurated combos to test the auto-suggested path).
+- Michael reviews outputs without seeing which were curated vs auto-generated.
+- Pass bar: ≥80% of curated outputs and ≥40 of 50 example titles across all queries judged defensible per the §Success Criteria rubric.
+- If the gate fails, the problem is the analysis quality or trope taxonomy, not the interface — iterate on those before building UI.
+
 ### Phase 1: Interactive MVP
 
 Build:
@@ -671,7 +678,11 @@ Add:
 3. Should the app show audience/critic scores, or avoid implying false precision?
 4. Should user-generated trope mappings be accepted early?
 5. Should the initial dataset be manually curated from personal taste, public lists, or a formal taxonomy?
-6. Is the wedge creative writers, film nerds, YouTubers, or development professionals?
+
+**Resolved in v0.2:**
+- Wedge user: screenwriters / fiction writers (was: open).
+- TV scope: movies and limited series in MVP; ongoing TV only when culturally central (was: open).
+- Freshness scoring: qualitative tiers in MVP; numeric score deferred to Phase 2 (was: heuristic 2x2).
 
 ## Current Verdict
 
